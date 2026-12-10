@@ -84,7 +84,7 @@ Credentials are read from `.env`, which Git ignores. SSH host key checking is
 off by default for lab use; set `NETCONF_HOSTKEY_VERIFY=true` for real networks.
 
 ## Team
-
-- Members: John Sancho (Webex API, Recorder)
-- Members: Ralph Geralde (Scrum Leader, NETCONF and YANG)
-- Members: Jasper Enierga (QA and CI/CD)
+- Members: 
+ Ralph Geralde (Scrum Leader, NETCONF and YANG)
+ John Sancho (Webex API, Recorder)
+ Jasper Enierga (QA and CI/CD)
