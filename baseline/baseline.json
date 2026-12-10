@@ -1,0 +1,24 @@
+{
+  "l1-audit-baseline:device": {
+    "hostname": "CSR1kv",
+    "domain-name": "example.netacad.com",
+    "banner-motd": "^CAuthorized access only^C",
+    "ntp-server": [
+      "192.168.56.1"
+    ],
+    "interface": [
+      {
+        "name": "GigabitEthernet1",
+        "enabled": true,
+        "description": "VBox"
+      },
+      {
+        "name": "Loopback0",
+        "enabled": true,
+        "description": "Management loopback",
+        "ipv4-address": "10.0.0.1",
+        "netmask": "255.255.255.255"
+      }
+    ]
+  }
+}
