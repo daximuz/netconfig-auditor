@@ -87,3 +87,4 @@ off by default for lab use; set `NETCONF_HOSTKEY_VERIFY=true` for real networks.
 
 - Members: John Sancho (Webex API, Recorder)
 - Members: Ralph Geralde (Scrum Leader, NETCONF and YANG)
+- Members: Jasper Enierga (QA and CI/CD)
