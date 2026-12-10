@@ -85,4 +85,4 @@ off by default for lab use; set `NETCONF_HOSTKEY_VERIFY=true` for real networks.
 
 ## Team
 
-- Members: Ralph Geralde (Scrum Leader, NETCONF and YANG)
+- Members: TBD
