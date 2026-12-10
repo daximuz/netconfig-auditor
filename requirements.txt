@@ -1,0 +1,9 @@
+ncclient
+requests
+xmltodict
+python-dotenv
+yangson
+pyang
+rich
+setuptools<81   # pyang still imports pkg_resources
+cryptography<46; python_version < "3.9"   # quieter, stable on the DEVASC VM
