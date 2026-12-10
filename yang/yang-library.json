@@ -1,0 +1,13 @@
+{
+  "ietf-yang-library:modules-state": {
+    "module-set-id": "l1-audit-1",
+    "module": [
+      {
+        "name": "l1-audit-baseline",
+        "revision": "2026-12-10",
+        "namespace": "urn:it26210:yang:l1-audit-baseline",
+        "conformance-type": "implement"
+      }
+    ]
+  }
+}

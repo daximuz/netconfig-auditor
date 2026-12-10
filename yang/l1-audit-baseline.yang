@@ -1,0 +1,78 @@
+module l1-audit-baseline {
+  yang-version 1.1;
+  namespace "urn:it26210:yang:l1-audit-baseline";
+  prefix l1ab;
+
+  organization "IT26210 DEVASC Capstone Team";
+  contact "Level 1 Support Engineering";
+  description
+    "Standard data model for the settings that the Network
+     Configuration Auditor checks on a Cisco IOS XE router.";
+
+  revision 2026-12-10 {
+    description "Initial version.";
+  }
+
+  typedef ipv4-dotted {
+    type string {
+      pattern '((25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\.){3}'
+            + '(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])';
+    }
+    description "IPv4 address in dotted-decimal form.";
+  }
+
+  container device {
+    description "Audited settings of one network device.";
+
+    leaf hostname {
+      type string {
+        length "1..63";
+        pattern '[a-zA-Z][a-zA-Z0-9\-_]*';
+      }
+      mandatory true;
+      description "Device hostname.";
+    }
+
+    leaf domain-name {
+      type string;
+      description "IP domain name.";
+    }
+
+    leaf banner-motd {
+      type string;
+      description "Message-of-the-day banner.";
+    }
+
+    leaf-list ntp-server {
+      type string;
+      description "Configured NTP servers.";
+    }
+
+    list interface {
+      key "name";
+      description "Interfaces expected on the device.";
+
+      leaf name {
+        type string;
+        description "Interface name.";
+      }
+      leaf enabled {
+        type boolean;
+        mandatory true;
+        description "True when the interface is not shut down.";
+      }
+      leaf description {
+        type string;
+        description "Interface description.";
+      }
+      leaf ipv4-address {
+        type ipv4-dotted;
+        description "Static IPv4 address.";
+      }
+      leaf netmask {
+        type ipv4-dotted;
+        description "IPv4 subnet mask.";
+      }
+    }
+  }
+}
